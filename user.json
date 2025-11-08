@@ -1,0 +1,421 @@
+{
+  "id": 1,
+  "first_name": "Super admin",
+  "last_name": "Crona",
+  "mobile": "331-604-0938",
+  "email": "superadmin@autoconnect.digital",
+  "profession": null,
+  "verified": true,
+  "status": "APPROVED",
+  "type": null,
+  "roles": [
+    {
+      "id": 1,
+      "name": "super-admin",
+      "permissions": [
+        {
+          "id": 1,
+          "name": "makes.edit"
+        },
+        {
+          "id": 2,
+          "name": "makes.show"
+        },
+        {
+          "id": 3,
+          "name": "models.edit"
+        },
+        {
+          "id": 4,
+          "name": "models.show"
+        },
+        {
+          "id": 5,
+          "name": "models.map"
+        },
+        {
+          "id": 6,
+          "name": "variants.edit"
+        },
+        {
+          "id": 7,
+          "name": "variants.show"
+        },
+        {
+          "id": 8,
+          "name": "specs.edit"
+        },
+        {
+          "id": 9,
+          "name": "specs.show"
+        },
+        {
+          "id": 10,
+          "name": "specs_groups.edit"
+        },
+        {
+          "id": 11,
+          "name": "specs_groups.show"
+        },
+        {
+          "id": 12,
+          "name": "vehicles.show"
+        },
+        {
+          "id": 13,
+          "name": "body_types.edit"
+        },
+        {
+          "id": 14,
+          "name": "body_types.show"
+        },
+        {
+          "id": 15,
+          "name": "fuel_types.show"
+        },
+        {
+          "id": 16,
+          "name": "fuel_types.edit"
+        },
+        {
+          "id": 17,
+          "name": "locations.edit"
+        },
+        {
+          "id": 18,
+          "name": "colors.edit"
+        },
+        {
+          "id": 19,
+          "name": "colors.show"
+        },
+        {
+          "id": 20,
+          "name": "colors.map"
+        },
+        {
+          "id": 21,
+          "name": "trim.show"
+        },
+        {
+          "id": 22,
+          "name": "service_status.show"
+        },
+        {
+          "id": 23,
+          "name": "service_status.edit"
+        },
+        {
+          "id": 24,
+          "name": "finance.edit"
+        },
+        {
+          "id": 25,
+          "name": "finance.show"
+        },
+        {
+          "id": 26,
+          "name": "banks.edit"
+        },
+        {
+          "id": 27,
+          "name": "banks.show"
+        },
+        {
+          "id": 28,
+          "name": "service_requests.edit"
+        },
+        {
+          "id": 29,
+          "name": "service_requests.show"
+        },
+        {
+          "id": 30,
+          "name": "service_requests.delete"
+        },
+        {
+          "id": 31,
+          "name": "orders.edit"
+        },
+        {
+          "id": 32,
+          "name": "orders.show"
+        },
+        {
+          "id": 33,
+          "name": "vehicle_forms.show"
+        },
+        {
+          "id": 34,
+          "name": "general_forms.show"
+        },
+        {
+          "id": 35,
+          "name": "used_vehicles.edit"
+        },
+        {
+          "id": 36,
+          "name": "used_vehicles.show"
+        },
+        {
+          "id": 37,
+          "name": "used_vehicles.delete"
+        },
+        {
+          "id": 38,
+          "name": "stock_reports.show"
+        },
+        {
+          "id": 39,
+          "name": "customers.edit"
+        },
+        {
+          "id": 40,
+          "name": "customers.show"
+        },
+        {
+          "id": 41,
+          "name": "customers.delete"
+        },
+        {
+          "id": 42,
+          "name": "admins.edit"
+        },
+        {
+          "id": 43,
+          "name": "admins.show"
+        },
+        {
+          "id": 44,
+          "name": "admins.delete"
+        },
+        {
+          "id": 45,
+          "name": "accessories.edit"
+        },
+        {
+          "id": 46,
+          "name": "accessories.show"
+        },
+        {
+          "id": 47,
+          "name": "accessories.delete"
+        },
+        {
+          "id": 48,
+          "name": "transmissions.edit"
+        },
+        {
+          "id": 49,
+          "name": "transmissions.show"
+        },
+        {
+          "id": 50,
+          "name": "transmissions.delete"
+        },
+        {
+          "id": 51,
+          "name": "banners.edit"
+        },
+        {
+          "id": 52,
+          "name": "banners.show"
+        },
+        {
+          "id": 53,
+          "name": "banners.delete"
+        },
+        {
+          "id": 54,
+          "name": "roles.edit"
+        },
+        {
+          "id": 55,
+          "name": "roles.show"
+        },
+        {
+          "id": 56,
+          "name": "roles.delete"
+        },
+        {
+          "id": 57,
+          "name": "invoices.edit"
+        },
+        {
+          "id": 58,
+          "name": "invoices.show"
+        },
+        {
+          "id": 59,
+          "name": "invoices.delete"
+        },
+        {
+          "id": 60,
+          "name": "ford.edit"
+        },
+        {
+          "id": 61,
+          "name": "chery.edit"
+        },
+        {
+          "id": 62,
+          "name": "articles.show"
+        },
+        {
+          "id": 63,
+          "name": "articles.edit"
+        },
+        {
+          "id": 64,
+          "name": "rsa.show"
+        },
+        {
+          "id": 65,
+          "name": "payments.show"
+        },
+        {
+          "id": 66,
+          "name": "reports.show"
+        },
+        {
+          "id": 67,
+          "name": "leeds.show"
+        },
+        {
+          "id": 68,
+          "name": "leeds.assign_sales_to_leads"
+        },
+        {
+          "id": 69,
+          "name": "leeds.confirm_lead_vehicle_order"
+        },
+        {
+          "id": 70,
+          "name": "additional_fees.edit"
+        },
+        {
+          "id": 71,
+          "name": "service_providers.show"
+        },
+        {
+          "id": 72,
+          "name": "service_providers.crud"
+        },
+        {
+          "id": 73,
+          "name": "users.show"
+        },
+        {
+          "id": 74,
+          "name": "users.edit"
+        },
+        {
+          "id": 75,
+          "name": "owned-users.show"
+        },
+        {
+          "id": 76,
+          "name": "owned-users.edit"
+        },
+        {
+          "id": 77,
+          "name": "work_sectors.show"
+        },
+        {
+          "id": 78,
+          "name": "work_sectors.edit"
+        },
+        {
+          "id": 79,
+          "name": "products.show"
+        },
+        {
+          "id": 80,
+          "name": "products.edit"
+        },
+        {
+          "id": 81,
+          "name": "applications.get"
+        },
+        {
+          "id": 82,
+          "name": "offers.show"
+        },
+        {
+          "id": 83,
+          "name": "offers.edit"
+        },
+        {
+          "id": 84,
+          "name": "access.all"
+        },
+        {
+          "id": 85,
+          "name": "distributors.show"
+        },
+        {
+          "id": 86,
+          "name": "distributors.edit"
+        },
+        {
+          "id": 87,
+          "name": "distributors.create"
+        },
+        {
+          "id": 88,
+          "name": "distributors.delete"
+        },
+        {
+          "id": 89,
+          "name": "dashboard.show"
+        },
+        {
+          "id": 90,
+          "name": "add-entity-values"
+        },
+        {
+          "id": 91,
+          "name": "update-step-status"
+        },
+        {
+          "id": 92,
+          "name": "order_steps.show"
+        },
+        {
+          "id": 93,
+          "name": "order_steps.edit"
+        },
+        {
+          "id": 94,
+          "name": "order_steps.create"
+        },
+        {
+          "id": 95,
+          "name": "order_steps.delete"
+        },
+        {
+          "id": 96,
+          "name": "manage-quotations.show"
+        },
+        {
+          "id": 97,
+          "name": "manage-quotations.edit"
+        },
+        {
+          "id": 98,
+          "name": "manage-quotations.create"
+        },
+        {
+          "id": 99,
+          "name": "manage-quotations.delete"
+        },
+        {
+          "id": 100,
+          "name": "terms_and_conditions.edit"
+        }
+      ]
+    }
+  ],
+  "address": null,
+  "sales_type": null
+}
